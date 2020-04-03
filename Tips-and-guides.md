@@ -37,7 +37,7 @@ Enabling Button 1 and leaving everything else blank, will disable the existing s
 Enabling Button 1 and entering all the necessary information, will replace submenu 1 for the chosen category and so on. Do this for all the submenu items you wish to edit. 
 1. Click Button 1 to 7 to edit the submenu item you wish.
 1. Choose between editing a submenu item using one of your Favourites, a built in skin preset, a script or an add-on.
-1. "Path": 
+1. "Path":  
 If you have chosen editing a submenu item using one of your Favourites, a dialog will open up with all your favourites. You can add almost any item within Kodi to your Favourites using the context menu.  
 If you have chosen editing a submenu item using a built in skin preset, the presets dialog will open up. This allows you to choose any item in the sections or to enter a custom action yourself (bottom left item).  
 If you have chosen editing a submenu item using a script, a dialog will open up where you can select one of the scripts.  
@@ -47,7 +47,7 @@ If you have chosen editing a submenu item using an add-on, a dialog will open up
 You can add additional submenus to a category with less than 7 submenu items: eg. if a category has 4 submenus, you can enable Button 5, 6 and 7 to add 3 additional custom submenus. 
 1. Click Button 1 to 7 to add the submenu item you wish.
 1. Choose between adding a submenu item from one of your Favourites, a built in skin preset, a script or an add-on.
-1. "Path": 
+1. "Path":  
 If you have chosen adding a submenu item from a Favourite, a dialog will open up with all your favourites. You can add almost any item within Kodi to your Favourites using the context menu.  
 If you have chosen adding a submenu item from a built in skin preset, the presets dialog will open up. This allows you to choose any item in the sections or to enter a custom action yourself (bottom left item).  
 If you have chosen adding a submenu item from a script, a dialog will open up where you can select one of the scripts.  
