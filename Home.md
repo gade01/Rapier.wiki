@@ -8,19 +8,18 @@ Rapier tries to support all the latest features Kodi has to offer as long as it 
 
 
 ## Supported Kodi versions:
-
-XBMC 10 Dharma
-XBMC 11 Eden
-XBMC 12 Frodo
-XBMC 13 Gotham
-Kodi 14 Helix
-Kodi 15 Isengard
-Kodi 16 Jarvis
-Kodi 17 Krypton
-Kodi 18 Leia
-Kodi 19 Matrix
+* XBMC 10 Dharma
+* XBMC 11 Eden
+* XBMC 12 Frodo
+* XBMC 13 Gotham
+* Kodi 14 Helix
+* Kodi 15 Isengard
+* Kodi 16 Jarvis
+* Kodi 17 Krypton
+* Kodi 18 Leia
+* Kodi 19 Matrix
 
 ## Actively developed versions:
-Rapier 10 (Kodi 17 Krypton)
-Rapier 11 (Kodi 18 Leia
-Rapier 12 (Kodi 19 Matrix)
+* Rapier 10 (Kodi 17 Krypton)
+* Rapier 11 (Kodi 18 Leia
+* Rapier 12 (Kodi 19 Matrix)
