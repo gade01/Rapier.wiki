@@ -12,7 +12,7 @@ To get the most out of Rapier the following add-ons are required - they should b
 * [White Studio Icons add-on](http://mirrors.kodi.tv/addons/jarvis/resource.images.studios.white/)
 
 
-## cdvgwrhb
+## Supported official addons
 
 The following add-ons are supported by Rapier.
 They can be installed using the Kodi Add-on Manager or manually using the links below. 
