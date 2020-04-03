@@ -21,3 +21,5 @@
 * [ExtendedInfo for movie/tv show cast/crew members](Tips-and-guides#ExtendedInfo-for-movie/tv-show-cast/crew-members)
 * [Mouse / touch device support](Tips-and-guides#Mouse-/-touch-device-support)
 * [Low powered devices](Tips-and-guides#Low-powered-devices)
+
+**[Screenshots](Screenshots)**
