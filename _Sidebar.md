@@ -16,7 +16,7 @@
 * [Creating a custom category](Tips-and-guides#Creating-a-custom-category)
 * [Adding, removing and editing submenus](Tips-and-guides#Adding,-removing-and-editing-submenus)
 * [Proper naming of files](Tips-and-guides#Proper-naming-of-files)
-* [Missing tv show clear logos in the TV Shows Today widget in the home screen](Tips-and-guides#Missing-tv-show-clear-logos-in-the-tv-shows-Today-widget-in-the-home-screen)
+* [Missing tv show clear logos in the home screen TV Shows Today widget](Tips-and-guides#Missing-tv-show-clear-logos-in-the-home-screen-tv-shows-today-widget)
 * [Missing Upcoming TV Shows widget](Tips-and-guides#Missing-upcoming-tv-shows-widget)
 * [ExtendedInfo for movie/tv show cast/crew members](Tips-and-guides#ExtendedInfo-for-movie/tv-show-cast/crew-members)
 * [Mouse / touch device support](Tips-and-guides#Mouse-/-touch-device-support)
