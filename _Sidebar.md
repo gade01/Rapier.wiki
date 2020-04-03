@@ -14,7 +14,7 @@
 
 **[Tips and guides](Tips-and-guides#Creating-a-custom-category)**
 * [Creating a custom category](Tips-and-guides#Creating-a-custom-category)
-* [Adding, removing and editing submenus](Tips-and-guides#Adding,-removing-and-editing-submenus)
+* [Adding, removing and editing submenus](Tips-and-guides#Adding-removing-and-editing-submenus)
 * [Proper naming of files](Tips-and-guides#Proper-naming-of-files)
 * [Missing tv show clear logos in the home screen TV Shows Today widget](Tips-and-guides#Missing-tv-show-clear-logos-in-the-home-screen-tv-shows-today-widget)
 * [Missing Upcoming TV Shows widget](Tips-and-guides#Missing-upcoming-tv-shows-widget)
