@@ -1,3 +1,7 @@
+**[Home](wiki)**
+* [Skin features](Skin-features)
+* [Required addons](Required-addons)
+
 **[Install](Install)**
 
 **[Development repository](Development-repository)**
