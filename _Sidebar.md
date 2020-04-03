@@ -11,3 +11,13 @@
 * [Required addons](Addons#Required-add-ons)
 * [Supported official addons](Addons#Supported-official-add-ons)
 * [Supported unofficial addons](Addons#Supported-unofficial-add-ons)
+
+**[Tips and guides](Tips-and-guides#Creating-a-custom-category)**
+* [Creating a custom category](Tips-and-guides#Creating-a-custom-category)
+* [Adding, removing and editing submenus](Tips-and-guides#Adding,-removing-and-editing-submenus)
+* [Proper naming of files](Tips-and-guides#Proper-naming-of-files)
+* [Missing tv show clear logos in the TV Shows Today widget in the home screen](Tips-and-guides#Missing-tv-show-clear-logos-in-the-tv-shows-Today-widget-in-the-home-screen)
+* [Missing Upcoming TV Shows widget](Tips-and-guides#Missing-upcoming-tv-shows-widget)
+* [ExtendedInfo for movie/tv show cast/crew members](Tips-and-guides#ExtendedInfo-for-movie/tv-show-cast/crew-members)
+* [Mouse / touch device support](Tips-and-guides#Mouse-/-touch-device-support)
+* [Low powered devices](Tips-and-guides#Low-powered-devices)
