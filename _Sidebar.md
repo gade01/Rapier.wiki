@@ -2,7 +2,7 @@
 
 **[Development repository](Development-repository)**
 
-**[Add-ons](Add-ons)**
-* [Required add-ons](Required-add-ons)
-* [Supported official add-ons](Supported-official-add-ons)
-* [Supported unofficial add-ons](Supported-unofficial-add-ons)
+**[Addons](Addons)**
+* [Required addons](Required-addons)
+* [Supported official addons](Supported-official-addons)
+* [Supported unofficial addons](Supported-unofficial-addons)
