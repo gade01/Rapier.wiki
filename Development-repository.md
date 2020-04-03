@@ -4,7 +4,7 @@ I have created an add-on repository for Rapier and my other add-ons. This means 
 You will still automatically get the official updates. 
 
 To install this repository, you must do so by following these steps: 
-1. Download the zip file containing Gade's Add-on Repository from Github
+1. [Download the zip file containing Gade's Add-on Repository from Github](https://github.com/gade01/repository.gade/raw/master/leia/repository.gade/repository.gade-2.1.1.zip)
 1. Start Kodi
 1. Navigate to Settings
 1. Add-ons
