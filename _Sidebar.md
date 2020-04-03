@@ -1,3 +1,3 @@
 **[Install](Install)**
 
-**[Development repository](development-repository)**
+**[Development repository](Development-repository)**
