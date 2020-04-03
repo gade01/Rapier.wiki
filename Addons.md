@@ -38,3 +38,16 @@ They can be installed using the Kodi Add-on Manager or manually using the links 
 * [Autocompletion for virtual keyboard](https://github.com/phil65/plugin.program.autocompletion)
 * [Special Features](https://kodi.wiki/view/Add-on:Special_Features)
 * Image resource genre icons, weather icons and genre fanart, weather fanart add-ons...
+
+
+## Supported unofficial add-ons
+
+The following add-ons are supported by Rapier. They can be installed manually using the links below. 
+
+* [Netflix Add-on](https://forum.kodi.tv/showthread.php?tid=329767)
+* [Artwork Beef](https://forum.kodi.tv/showthread.php?tid=258886)
+* [TheMovieDb Helper](https://forum.kodi.tv/showthread.php?tid=345847)
+* [MyPicsDB](https://forum.kodi.tv/showthread.php?tid=133905)
+* [IMDB Update](https://forum.kodi.tv/showthread.php?tid=167754)
+* [Library Editor](https://forum.kodi.tv/showthread.php?tid=158775)
+* [Script.youtube.browser](https://github.com/phil65/script.youtube.browser)
