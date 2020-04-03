@@ -101,7 +101,7 @@ To make the most of your experience, make sure these skin settings are set:
 * Skin Settings > Home > Show navigation buttons > ENABLED
 
 
-## Low powered devices[edit]
+## Low powered devices
 Rapier can be a bit rough on lower powered devices. Especially entering libraries for the first time after launch can take a while.  
 Several skin settings have been made to improve performance: 
 * Skin Settings > General > Enable low CPU power mode  
