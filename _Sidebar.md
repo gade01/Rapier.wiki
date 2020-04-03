@@ -1,6 +1,7 @@
 **[Home](Home)**
-* [Skin features](Skin-features)
-* [Required addons](Required-addons)
+* [Skin features](Home#Skin-features)
+* [Supported Kodi versions](Home#Supported-kodi-versions)
+* [Actively developed versions](Home#Actively-developed-versions)
 
 **[Install](Install)**
 
