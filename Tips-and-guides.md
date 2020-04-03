@@ -53,3 +53,22 @@ You can add additional submenus to a category with less than 7 submenu items: eg
        * If you have chosen adding a submenu item from a script, a dialog will open up where you can select one of the scripts.  
        * If you have chosen adding a submenu item from an add-on, a dialog will open up where you can select one of the add-ons.
    4. "Label" allows you to enter the name of the submenu.
+
+
+## Proper naming of files
+Rapier reads all file names.  
+If you use some of the below tags in the file name, additional media flags are displayed automatically. 
+* "bluray" / "blu-ray" / "bdrip" / "brrip" / "bd25" / "bd50": displays a Blu-ray logo
+* "web-dl" / "web-download" / "webrip": displays a web-dl logo
+* ".3d." / "hsbs" / "sbs" / "half-sbs": displays a 3D logo
+The stereoscopic mode can also be automatically detected by Kodi, so you might see this logo without the tags in the file name.
+* "hddvd" / "hd-dvd": displays a HD-DVD logo
+* "dvd" / "dvdrip": displays a DVD logo
+The DVD logo will also be displayed if the file extension is: .img / .ifo / .vob
+* "hdtv": displays a HD TV logo
+* "sdtv" / "pdtv": displays a SD TV logo
+* "vhs": displays a VHS logo
+* ".atmos": if your file contains either TrueHD or E-AC3 (Dolby Digital Plus) audio, a Dolby Atmos logo will display
+* "dtsx" / "dts-x": if your file contains DTS-HD Master Audio, a DTS:X logo will display
+* "dtses" / "dts-es": if your file contains DTS Audio, a DTS-ES logo will display
+* ".unrated": displays an "Unrated" media flag
