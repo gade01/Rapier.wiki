@@ -1,6 +1,6 @@
 ## Creating a custom category
 This is a step-by-step guide to adding a custom category. Up to 16 custom categories are available. 
-Go to Skin Settings > Home > Category Menu
+1. Go to Skin Settings > Home > Category Menu
 1. Click "Add more categories"
 1. Click "Category 1-4" to activate custom category 1-4, "Category 5-8" to activate custom category 5-8, "Category 9-12" to activate custom category 9-12 or "Category 13-16" to activate custom category 13-16
 1. Choose between adding a custom category from one of your Favourites or from a built in skin preset. 
@@ -28,28 +28,28 @@ The button below will display the chosen background option and the image to the 
 
 ## Adding, removing and editing submenus
 This is a step-by-step guide to adding, removing or editing submenus. You can add up to 7 submenus for each category. 
-* Go to Skin Settings > Home > Category Submenu. 
+* Go to Skin Settings > Home > Category Submenu.  
 All of your enabled categories are displayed here: Music / Videos / Movies / TV Shows / Add-ons / Pictures / General / System / Live TV / Weather / Custom Category 1-16  
 Clicking any of them allows you to add, remove or edit the submenus.
-* To **remove** an existing hardcoded submenu from the Music / Videos / Movies / TV Shows / Add-ons / Pictures / General / System / Live TV / Weather categories:
+* To **remove** an existing hardcoded submenu from the Music / Videos / Movies / TV Shows / Add-ons / Pictures / General / System / Live TV / Weather categories:  
 Enabling Button 1 and leaving everything else blank, will disable the existing submenu 1 for the chosen category and so on. Do this for all the submenu items you wish to remove.
 * To **edit** any submenu item for a category:
 Enabling Button 1 and entering all the necessary information, will replace submenu 1 for the chosen category and so on. Do this for all the submenu items you wish to edit. 
 1. Click Button 1 to 7 to edit the submenu item you wish.
 1. Choose between editing a submenu item using one of your Favourites, a built in skin preset, a script or an add-on.
 1. "Path": 
-If you have chosen editing a submenu item using one of your Favourites, a dialog will open up with all your favourites. You can add almost any item within Kodi to your Favourites using the context menu.
-If you have chosen editing a submenu item using a built in skin preset, the presets dialog will open up. This allows you to choose any item in the sections or to enter a custom action yourself (bottom left item).
-If you have chosen editing a submenu item using a script, a dialog will open up where you can select one of the scripts.
+If you have chosen editing a submenu item using one of your Favourites, a dialog will open up with all your favourites. You can add almost any item within Kodi to your Favourites using the context menu.  
+If you have chosen editing a submenu item using a built in skin preset, the presets dialog will open up. This allows you to choose any item in the sections or to enter a custom action yourself (bottom left item).  
+If you have chosen editing a submenu item using a script, a dialog will open up where you can select one of the scripts.  
 If you have chosen editing a submenu item using an add-on, a dialog will open up where you can select one of the add-ons.
 1. "Label" allows you to enter the name of the submenu.
-*To **add** a submenu item for any category:
+* To **add** a submenu item for any category:
 You can add additional submenus to a category with less than 7 submenu items: eg. if a category has 4 submenus, you can enable Button 5, 6 and 7 to add 3 additional custom submenus. 
 1. Click Button 1 to 7 to add the submenu item you wish.
 1. Choose between adding a submenu item from one of your Favourites, a built in skin preset, a script or an add-on.
 1. "Path": 
-If you have chosen adding a submenu item from a Favourite, a dialog will open up with all your favourites. You can add almost any item within Kodi to your Favourites using the context menu.
-If you have chosen adding a submenu item from a built in skin preset, the presets dialog will open up. This allows you to choose any item in the sections or to enter a custom action yourself (bottom left item).
-If you have chosen adding a submenu item from a script, a dialog will open up where you can select one of the scripts.
+If you have chosen adding a submenu item from a Favourite, a dialog will open up with all your favourites. You can add almost any item within Kodi to your Favourites using the context menu.  
+If you have chosen adding a submenu item from a built in skin preset, the presets dialog will open up. This allows you to choose any item in the sections or to enter a custom action yourself (bottom left item).  
+If you have chosen adding a submenu item from a script, a dialog will open up where you can select one of the scripts.  
 If you have chosen adding a submenu item from an add-on, a dialog will open up where you can select one of the add-ons.
 1. "Label" allows you to enter the name of the submenu.
