@@ -1,4 +1,4 @@
-**[Home](wiki)**
+**[Home](Home)**
 * [Skin features](Skin-features)
 * [Required addons](Required-addons)
 
