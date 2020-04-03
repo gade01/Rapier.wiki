@@ -7,6 +7,17 @@ Important considerations are put on usability, performance, and providing the us
 Rapier tries to support all the latest features Kodi has to offer as long as it fits in with the skin's design goals.
 
 
+## Skin features:
+* [Custom home items](https://kodi.wiki/view/Custom_home_items)
+* Movie, tv show and music video clear logos and clear art
+* Music clear logos and cd art
+* [Extra fanart](https://kodi.wiki/view/Artwork)
+* Touch support
+* Splash screen (video, audio or image)
+* [PVR & Live TV/Radio](https://kodi.wiki/view/PVR)
+* Games support
+
+
 ## Supported Kodi versions:
 * XBMC 10 Dharma
 * XBMC 11 Eden
