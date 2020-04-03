@@ -1,6 +1,6 @@
 ### Development version / Gade's Add-on Repository
 
-I have created an add-on repository for Rapier and my other add-ons. This means that if you install this repository, you will always automatically receive the newest and freshest development updates of Rapier. 
+I have created an add-on repository for Rapier and my other add-ons. This means that if you install this repository, you will always automatically receive the newest and freshest development updates of Rapier.  
 You will still automatically get the official updates. 
 
 To install this repository, you must do so by following these steps: 
