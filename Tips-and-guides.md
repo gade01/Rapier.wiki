@@ -72,3 +72,48 @@ The DVD logo will also be displayed if the file extension is: .img / .ifo / .vob
 * "dtsx" / "dts-x": if your file contains DTS-HD Master Audio, a DTS:X logo will display
 * "dtses" / "dts-es": if your file contains DTS Audio, a DTS-ES logo will display
 * ".unrated": displays an "Unrated" media flag
+
+
+## Missing tv show clear logos in the home screen TV Shows Today widget
+Go to Skin Settings -> Add-ons -> Artwork Downloader -> Download Presets - TV Shows -> Click the Clear Logo button and wait for the script to finish.  
+This should add all clear logos for the tv shows to your library.  
+You can do this with clear art as well if you wish.
+
+
+## Missing Upcoming TV Shows widget
+If you don't see the Upcoming TV Shows widget on the home screen, you probably need to enable it in the Tv Show - Next Aired add-on settings.  
+* Go to Add-ons > My Add-ons > Program Add-ons > TV Show - Next Aired > Settings
+* ENABLE the setting "Show all tv shows for home screen (needs skin support)"
+* Restart Kodi
+
+
+## ExtendedInfo for movie/tv show cast/crew members
+To activate ExtendedInfo (using script.extendedinfo) for movie/tv show cast members, press down from the selected cast member in the video information window.  
+You can click any director/writer throughout the skin to activate ExtendedInfo.
+
+
+## Mouse / touch device support
+Mouse and touch devices are indeed supported by this skin.  
+To make the most of your experience, make sure these skin settings are set: 
+* Skin Settings > General > Hide dialog close buttons > DISABLED
+* Skin Settings > General > Hide top options menu bar (only show when selected) > DISABLED
+* Skin Settings > General > Hide top bar when idle > DISABLED
+* Skin Settings > Home > Show navigation buttons > ENABLED
+
+
+## Low powered devices[edit]
+Rapier can be a bit rough on lower powered devices. Especially entering libraries for the first time after launch can take a while.  
+Several skin settings have been made to improve performance: 
+* Skin Settings > General > Enable low CPU power mode  
+_When enabled, you can choose between these two options:_
+  1. Disable animations only. Selecting this option will disable selected animations.
+  2. Disable animations and CPU demanding skin settings. Selecting this option will disable selected animations AND these CPU demanding skin settings: 
+       * Video playing in the background
+       * Play trailers in a window
+       * Music CD art
+       * Animated backgrounds and fanart (both music and video)
+       * Music visualization and artist fanart in the background (when playing music)
+       * Fanart slideshow using script.artistslideshow (when playing music)
+* Skin Settings > Views  
+Here you can disable **all** view types you don't use in all windows and sections of Kodi.  
+TIP: Disabling **every single** view type you don't use will significantly speed up load times when entering windows and libraries.
