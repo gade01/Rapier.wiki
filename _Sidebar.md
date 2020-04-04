@@ -12,6 +12,8 @@
 * [Supported official addons](Addons#Supported-official-add-ons)
 * [Supported unofficial addons](Addons#Supported-unofficial-add-ons)
 
+**[Translations](Translations)**
+
 **[Tips and guides](Tips-and-guides#Creating-a-custom-category)**
 * [Creating a custom category](Tips-and-guides#Creating-a-custom-category)
 * [Adding, removing and editing submenus](Tips-and-guides#Adding-removing-and-editing-submenus)
@@ -23,3 +25,15 @@
 * [Low powered devices](Tips-and-guides#Low-powered-devices)
 
 **[Screenshots](Screenshots)**
+
+**[Skin settings](Skin-settings)**
+* [General](Skin-settings#General)
+* [Home](Skin-settings#Home)
+* [Media](Skin-settings#Media)
+* [Views](Skin-settings#Views)
+* [Configure menus](Skin-settings#Configure-menus)
+* [Weather](Skin-settings#Weather)
+* [Backgrounds](Skin-settings#Backgrounds)
+* [Add-ons](Skin-settings#Add-ons)
+* [Supported Add-ons](Skin-settings#Supported-add-ons)
+* [Reset Skin / Skin Settings](Skin-settings#Reset-skin-/-skin-settings)
