@@ -35,7 +35,7 @@ Use quick jump: Choose this to enable quick jump alphabet navigation wherever po
    - If you enable this option, a battery notification will be displayed in the top status bar. This will only be visible when using a battery powered device.
  - **Enable autocompletions for keyboard dialog** 
    - _This setting requires [script.extendedinfo](https://kodi.wiki/view/Add-on:ExtendedInfo_Script)._  
-This setting enables autocompletions by Google or Youtube for the keyboard dialog in Kodi. They show up as up to 9 clickable suggestions below the actual keyboard.
+This setting enables autocompletions by Google or Youtube for the keyboard dialog in Kodi. They show up as up to 9 clickable suggestions below the actual keyboard.  
 **STARTUP** 
    - _This section requires [script.skin.helper.service](https://kodi.wiki/view/Add-on:Skin_Helper_Service)._
  - **Enable splash screen (photo, video or music)** 
