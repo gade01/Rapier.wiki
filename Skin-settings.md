@@ -237,3 +237,111 @@ Enabling this setting will display a media flag with the number of audio languag
  - **Hide Next Aired** 
    - _Requires installation of the add-on [TV Show Next Aired](https://kodi.wiki/view/Add-on:TV_Show_-_Next_Aired)_  
 This setting will hide the tv show status media flag in the tv show and season library.
+
+
+## **VIEWS**
+**VIDEOS / MOVIES / TV SHOWS / EPISODES / MUSIC / MUSIC VIDEOS / PICTURES / ADD-ONS / PROGRAMS / MISCELLANEOUS** 
+   - Here you can disable all view types you don't use in all windows and sections of Kodi.  
+TIP: Disabling **every single** view type you don't use will significantly speed up load times when entering windows and libraries.
+
+
+## **CONFIGURE MENUS**
+**CONFIGURE MENUS** 
+ - **Shutdown Menu** 
+   - Here you can enable/disable shutdown menu items.  
+The items are enabled according to your hardware specifications.
+ - **Context Menu** 
+   - Here you can enable/disable context menu items.  
+Most items requires add-ons. If a required add-on is not installed, clicking an item will prompt you to install it.
+
+
+## **WEATHER**
+**WEATHER **
+ - **Enable weather** 
+   - This will enable or disable the weather notification in the top status bar.
+ - **Show in home window only / Show in all windows** 
+   - This will either display the weather notification in the home window only or in all windows.
+ - **Select weather icon pack** 
+   - This setting allows you to select an image resource add-on weather icons pack to use with the skin.  
+Defaults to Kodi's default weather icons if no image resource add-on is selected.
+
+
+## **BACKGROUNDS**
+**BACKGROUNDS** 
+ - **Fanart brightness - low / medium** 
+   - Opens up a dialog to select the fanart background brightness on a 0-100% scale. Default is 30%.
+ - **Animate custom backgrounds** 
+   - Enable this setting to animate the custom backgrounds.
+ - **Animate fanart backgrounds** 
+   - Enable this setting to animate the fanart backgrounds.
+ - **Time per Image for fanart backgrounds** 
+   - _This setting is only visible if the add-on [Skin Helper Backgrounds](https://github.com/kodi-community-addons/script.skin.helper.backgrounds) is installed._  
+_This setting is only enabled if fanart backgrounds have been selected for either the music, videos, movies, tv shows or pvr sections._  
+Clicking this button will bring up a numeric dialog. Use this to set the time in seconds each fanart image is shown. Defaults to 8 seconds.
+ - **Select movie / tv show genre background pack** 
+   - Select a genre background image pack to be used in the movies and tv shows genre node.
+ - **Select music / music video genre background pack** 
+   - Select a genre background image pack to be used in the music and music videos genre node.  
+
+**WIDGETS** 
+ - **Hide all widget backgrounds** 
+   - Enabling this will hide the backgrounds for all home screen widgets, when they are focused.  
+
+**CUSTOM BACKGROUNDS** 
+ - **Global** 
+   - Choose a custom single image or multi images to use globally throughout the skin.  
+You can set the background brightness from 0-100%.
+ - **Music / Videos / Movies / TV Shows** 
+   - For the music, videos, movies and tv shows sections, you can choose between four background options: 
+      * The global background.
+      * A custom single image.  
+You can set the background brightness from 0-100%, and choose between displaying the background in the home screen only or throughout the skin.
+      * Multi images.  
+You can set the background brightness from 0-100%, and choose between displaying the backgrounds in the home screen only or throughout the skin.
+      * Fanart images.  
+You can set the background brightness from 0-100%, and choose between displaying the backgrounds in the home screen only or throughout the skin.  
+This setting requires the add-on [Skin Helper Backgrounds](https://github.com/kodi-community-addons/script.skin.helper.backgrounds).  
+Select to display either random, recent, in progress or unwatched fanart images (all options will not be available for every category).  
+ - **TV / Radio** 
+   - For the tv and radio sections, you can choose between four background options: 
+      * The global background.
+      * A custom single image.  
+You can set the background brightness from 0-100%, and choose between displaying the background in the home screen only or throughout the skin.
+      * Multi images.  
+You can set the background brightness from 0-100%, and choose between displaying the backgrounds in the home screen only or throughout the skin.
+      * Random fanart images.  
+You can set the background brightness from 0-100%, and choose between displaying the backgrounds in the home screen only or throughout the skin.  
+This setting requires the add-on [Skin Helper Backgrounds](https://github.com/kodi-community-addons/script.skin.helper.backgrounds).  
+ - **Pictures** 
+   - For the pictures section, you can choose between five background options: 
+      * The global background.  
+      * A custom single image.  
+You can set the background brightness from 0-100%, and choose between displaying the background in the home screen only or throughout the skin.
+      * Multi images.  
+You can set the background brightness from 0-100%, and choose between displaying the backgrounds in the home screen only or throughout the skin.
+      * Latest images from your library.  
+You can set the background brightness from 0-100%, and choose between displaying the backgrounds in the home screen only or throughout the skin.  
+This setting requires the add-on [MyPicsDB](https://forum.kodi.tv/showthread.php?tid=133905).
+      * Random images from your library.  
+You can set the background brightness from 0-100%, and choose between displaying the backgrounds in the home screen only or throughout the skin.  
+This setting requires the add-on [MyPicsDB](https://forum.kodi.tv/showthread.php?tid=133905).
+.  
+ - **Add-ons / Games / General / System / Power** 
+   - For the programs, add-ons, games, general, system and power sections, you can choose between three background options: 
+      * The global background.
+      * A custom single image.  
+You can set the background brightness from 0-100%, and choose between displaying the background in the home screen only or throughout the skin.
+      * Multi images.  
+You can set the background brightness from 0-100%, and choose between displaying the backgrounds in the home screen only or throughout the skin.
+ - **Weather** 
+   - For the weather section, you can choose between 5 background options: 
+      * The global background.
+      * A custom single image.  
+You can set the background brightness from 0-100%, and choose between displaying the background in the home screen only or throughout the skin.
+      * Multi images.  
+You can set the background brightness from 0-100%, and choose between displaying the backgrounds in the home screen only or throughout the skin.
+      * Weather condition backgrounds.  
+Select the path to your weather fanart folder.  
+You can set the background brightness from 0-100%, and choose between displaying the backgrounds in the home screen only or throughout the skin.
+      * Condition (Add-on).  
+This setting allows you to select an image resource add-on weather fanart pack.
