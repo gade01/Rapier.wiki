@@ -345,3 +345,93 @@ Select the path to your weather fanart folder.
 You can set the background brightness from 0-100%, and choose between displaying the backgrounds in the home screen only or throughout the skin.
       * Condition (Add-on).  
 This setting allows you to select an image resource add-on weather fanart pack.
+
+
+## **ADD-ONS**  
+**LYRICS** 
+ - **Path** 
+   - Select your preferred lyrics add-on to use in the music visualization window.
+ - **Lyrics settings** 
+   - This will open the settings dialog for the selected lyrics add-on.  
+
+**ARTWORK DOWNLOADER** 
+ - **Settings** 
+   - This will open the settings dialog for the [Artwork Downloader](https://kodi.wiki/view/Add-on:Artwork_Downloader) add-on.
+ - **Download according to add-on settings** 
+   - This will download all artwork specified in the [Artwork Downloader](https://kodi.wiki/view/Add-on:Artwork_Downloader) settings.
+ - **Download presets - movies** 
+   - Hide or show all the settings for the movie artwork downloads.
+ - **All** 
+   - Download all movie artwork: poster, fanart, extra fanart, extra thumbs, thumbnail 16:9, clear art, clear logo.  
+All artwork for every movie will be downloaded.
+ - **Poster / Fanart / Extra fanart / Extra thumbs / Thumbnail 16:9 / Clear art / Clear logo** 
+   - Download only the movie artwork specified. The selected artwork for all movies wil be downloaded.
+ - **Download presets - tv shows** 
+   - Hide or show all the settings for the tv shows artwork downloads.
+ - **All** 
+   - Download all tv show artwork: poster, season poster, banner, season banner, fanart, extra fanart, extra thumbs, clear art, clear logo, tv thumb 16:9.  
+All artwork for every tv show will be downloaded.
+ - **Poster / Season poster / Banner / Season banner / Fanart / Extra fanart / Extra thumbs / Clear art / Clear logo / TV thumb 16:9** 
+   - Download only the tv show artwork specified. The selected artwork for all tv shows will be downloaded.
+ - **Download presets - music videos** 
+   - Hide or show all the settings for the music videos artwork downloads.
+ - **All** 
+   - Download all music video artwork: poster, fanart, extra fanart, clear art, clear logo.  
+All artwork for every music video will be downloaded.
+ - **Poster / Fanart / Extra fanart / Clear art / Clear logo** 
+   - Download only the music video artwork specified. The selected artwork for all music videos will be downloaded.  
+
+**IMDB UPDATE** 
+   - _This section will only be available of you have installed the add-on [IMDb Update](https://forum.kodi.tv/showthread.php?tid=167754) on your system._  
+ - **Settings** 
+   - This will open the settings dialog for the add-on [IMDb Update](https://forum.kodi.tv/showthread.php?tid=167754).
+ - **Update IMDb movie rating** 
+   - This will update the IMDb movie rating for all movies in your library.
+ - **Update IMDb movie rating (hidden)** 
+   - This will update the IMDb movie rating for all movies in your library.  
+The service will run in the background.
+ - **Update IMDb top 250** 
+   - This will update the IMDb top 250 for all movies in your library.
+ - **Update IMDb top 250 (hidden)** 
+   - This will update the IMDb top 250 for all movies in your library.  
+The service will run in the background.
+ - **Update MPAA rating** 
+   - This will update the MPAA rating for all movies in your library.
+ - **Update MPAA rating (hidden)** 
+   - This will update the MPAA rating for all movies in your library.  
+The service will run in the background.
+ - **Update All** 
+   - This will update all options for this add-on.
+ - **Update All (hidden)** 
+   - This will update all options for this add-on.  
+The service will run in the background.
+
+
+## **SUPPORTED ADD-ONS**
+   - This section contains two sub sections: 
+      * **Automatic installation from Kodi add-on repository**  
+This is a list of add-ons from the official Kodi add-on repository supported by Rapier. Each add-on will display a description when focused. 
+         * If an add-on is installed and enabled you will see the add-on version information. Clicking the add-on will open up the settings dialog.
+         * If an add-on is installed but disabled, clicking the item will prompt you to enable the add-on and guide you through the process. (Rapier 12 / Kodi 19 only)
+         * If an add-on is not installed, clicking the item will prompt you to install the add-on and guide you through the process.
+      * **Manual installation**  
+This list of add-ons supported by Rapier is not in the official Kodi add-on repository. Each add-on will display a description when focused. 
+         * If an add-on is installed and enabled you will see the add-on version information. Clicking the add-on will open up the settings dialog.
+         * If an add-on is installed but disabled, clicking the item will prompt you to enable the add-on and guide you through the process. (Rapier 12 / Kodi 19 only)
+         * If an add-on is not installed, clicking the item will display an error notification. You can only install these add-ons manually from zip.
+
+
+## **RESET SKIN / SKIN SETTINGS**
+**SKIN SETTINGS** 
+ - **Reset skin settings to default (press to confirm).** 
+   - This will reset all skin settings to default. You can NOT undo this action.
+ - **Export skin settings** 
+   - _Requires the add-on [Skin Helper Skinbackup](https://github.com/kodi-community-addons/script.skin.helper.skinbackup)_  
+Exports all the Rapier skin settings to your selected location.
+ - **Import skin settings** 
+   - _Requires the add-on [Skin Helper Skinbackup](https://github.com/kodi-community-addons/script.skin.helper.skinbackup)_  
+Imports all the Rapier skin settings from your selected location.  
+
+**OTHER** 
+ - **Reload skin** 
+   - This will reload the skin and can be useful for reloading xml files, images, fonts and other changes.
