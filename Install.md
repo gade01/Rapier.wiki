@@ -2,7 +2,7 @@
 1. The home screen
 1. Add-ons
 1. Download
-1. Look and feel (v16 and higher) 
+1. Look and feel 
 1. Skins
 1. Rapier
 1. Install
