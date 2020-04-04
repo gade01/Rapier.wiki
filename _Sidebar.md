@@ -36,4 +36,4 @@
 * [Backgrounds](Skin-settings#Backgrounds)
 * [Add-ons](Skin-settings#Add-ons)
 * [Supported Add-ons](Skin-settings#Supported-add-ons)
-* [Reset Skin / Skin Settings](Skin-settings#Reset-skin-/-skin-settings)
+* [Reset Skin / Skin Settings](Skin-settings#RESET-SKIN-/-SKIN-SETTINGS)
