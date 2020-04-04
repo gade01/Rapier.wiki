@@ -421,7 +421,7 @@ This list of add-ons supported by Rapier is not in the official Kodi add-on repo
          * If an add-on is not installed, clicking the item will display an error notification. You can only install these add-ons manually from zip.
 
 
-## **RESET SKIN / SKIN SETTINGS**
+## **RESET SKIN**
 **SKIN SETTINGS** 
  - **Reset skin settings to default (press to confirm).** 
    - This will reset all skin settings to default. You can NOT undo this action.
