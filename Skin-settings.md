@@ -122,3 +122,118 @@ If the weather category is disabled, the weather widget is displayed for the gen
  - **Videos / Movies / TV Shows / Music / Pictures / Programs / Add-ons / General** 
    - Select up to 6 add-on shortcuts for each category.  
 Selecting an add-on shortcut will disable the category icon for the chosen category.
+
+
+## **MEDIA**
+**GENERAL** 
+ - **Select rating** 
+   - This will open a dialog to select if the ratings used in media windows are the default ratings or user ratings ("My rating").  
+
+**VIDEOS** 
+ - **Play trailers in a window (video information window)** 
+   - This will play trailers in windowed mode in the video information window only.
+ - **Right clicking scrollbar plays trailer** 
+   - This setting will disable the playback of trailers when moving right or down from a scrollbar inside the video libraries.
+ - **Use alternative duration** 
+   - By default Kodi displays duration of videos in minutes (eg. 112 minutes). Enabling this setting will display the duration in hours and minutes (eg. 1h52).
+ - **Select movie genre icon pack** 
+   - This setting allows you to select an image resource add-on genre pack to use with the skin.  
+I recommend installing Xzener's Reflected Icons.  
+Defaults to use the skin.rapier/extras/moviegenres/ folder for manually adding images if no image resource add-on is selected.  
+
+**VIDEO PLAYING** 
+ - **Enable video playing in the background** 
+   - When playing video, this setting will enable the video playing in the background throughout the skin.  
+
+**FULLSCREEN VIDEO** 
+ - **Hide seekbar OSD during fullscreen playback** 
+   - Hides the seekbar when playing fullscreen audio or video.
+ - **Show information when paused** 
+   - Shows the information dialog, when video is paused.
+ - **Show clear art on OSD** 
+   - Displays clear art images on the OSD when playing movies or tv show episodes. If no clear art is available, a clear logo will be displayed. If no clear logo is available, the cover image will be displayed.  
+Clear art and clear logos require the add-on [Artwork Downloader](https://kodi.wiki/view/Add-on:Artwork_Downloader). You can either run [Artwork Downloader](https://kodi.wiki/view/Add-on:Artwork_Downloader) in the background using the add-on's settings, manually download the artwork in the movie or tv show library or download using Rapier's Add-ons skin settings section.
+ - **Show clear logo on OSD** 
+   - Displays clear logo images on the OSD when playing movies or tv show episodes. If no clear logo is available, the cover image will be displayed.  
+Clear logos require the add-on [Artwork Downloader](https://kodi.wiki/view/Add-on:Artwork_Downloader). You can either run [Artwork Downloader](https://kodi.wiki/view/Add-on:Artwork_Downloader) in the background using the add-on's settings, manually download the artwork in the movie or tv show library or download using Rapier's Add-ons skin settings section.
+ - **Show "Paused" in fullscreen video** 
+   - When pausing fullscreen video, this setting will dim the screen slighly and display a "Paused" label.  
+
+**TV SHOWS** 
+ - **Use banner / poster layout** 
+   - Choose between displaying tv show poster or banner images throughout the skin.  
+
+**TV / RADIO** 
+   - _This section will only be visible if live tv / PVR is enabled._
+ - **Select multi image path for tv channels / recordings** 
+   - Use this option to select a folder of images (or a folder with a single image) to be used in the tv channels / recordings view.  
+If no folder is selected, the default images will be used.
+ - **Select multi image path for radio channels / recordings** 
+   - Use this option to select a folder of images (or a folder with a single image) to be used in the radio channels / recordings view.  
+If no folder is selected, the default images will be used.  
+
+**MUSIC** 
+ - **Enable music CD art** 
+   - Enabling this will display CD Art images throughout the skin when playing music.  
+This requires either the add-on [CDArt Manager](https://kodi.wiki/view/Add-on:CdART_Manager) and/or manually adding cdart.png images to your music library folders.
+ - **Select music library path for clear logos** 
+   - Enter the path to your music library if you wish to enable clear logos in your Kodi music library.  
+_Leaving this blank will disable clear logos in the music library._
+ - **Select music genre icon pack** 
+   - This setting allows you to select an image resource add-on genre pack to use with the skin.  
+I recommend installing Music Genre Icons - Text.  
+Defaults to use the skin.rapier/extras/musicgenres/ folder for manually adding images if no image resource add-on is selected.  
+
+**MUSIC PLAYING** 
+ - **Enable fullscreen window when starting music** 
+   - _Removed from Kodi 19 / Rapier 12. Go to "Settings > Media > Music > Switch to visualization on playback" instead._  
+Enabling this setting will immediately open up the fullscreen music window when music playback is started.
+ - **Enable music visualization / artist fanart in the background** 
+   - Enable this setting to display music visualization or artist fanart in the background throughout the skin when playing music.
+ - **Choose background** 
+   - Clicking this button will open up a dialog, where you can choose between these background options throughout the skin:  
+      * Use only visualization for background
+      * Use only artist fanart for background
+      * Use both music visualization and artist fanart for background
+ - **Fanart slideshow** 
+   - Enabling this will display an artist slideshow in the background when playing music.  
+This setting requires the add-on [Artist Slideshow](https://kodi.wiki/view/Add-on:Artist_Slideshow) and the skin setting "Use only artist fanart for background" or "Use both music visualization and artist fanart for background".
+ - **Animate fanart backgrounds** 
+   - Enabling this will animate the fanart in the background throughout the skin.  
+This requires the skin setting "Use only artist fanart for background" or "Use both music visualization and artist fanart for background".  
+
+**FULLSCREEN MUSIC** 
+ - **Show CD art and info in fullscreen music playback** 
+   - Enabling this will display CD Art images in the music visualization when playing music.  
+This requires either the add-on [CDArt Manager](https://kodi.wiki/view/Add-on:CdART_Manager) and/or manually adding cdart.png images to your music library folders.
+ - **Show "Paused" in fullscreen music** 
+   - When pausing fullscreen music, this setting will dim the screen slighly and display a "Paused" label.
+ - **Enable video lyrics** 
+   - _Requires the add-on [CU LRC Lyrics](https://kodi.wiki/view/Add-on:CU_LRC_Lyrics)_  
+During fullscreen music playback, this will enable music video style animated lyrics in sync with the music playing.  
+[Watch this video demo.](https://kodi.wiki/view/Add-on:Rapier#Video_lyrics_for_fullscreen_music_playback_in_Rapier)  
+
+**PICTURES** 
+ - **Show "Paused" in picture slideshow** 
+   - When pausing a fullscreen picture slideshow, this setting will display the current time and a "Paused" label.  
+
+**MEDIA FLAGGING** 
+ - **Enable media flags _(Enabling all media flags may break the layout)_** 
+   - This setting will enable or disable all media flags.
+ - **Use default theme colour / Use white theme colour** 
+   - Choose between blue (default) or white media flags.
+ - **Hide video resolution** 
+   - This setting will hide the video resolution media flags.
+ - **Hide aspect ratio** 
+   - This setting will hide the aspect ratio media flags.
+ - **Hide rating** 
+   - This setting will hide the rating media flags.
+ - **Hide subtitle count** 
+   - _Requires installation of the add-on [Skin Helper Service](https://kodi.wiki/view/Add-on:Skin_Helper_Service)_  
+Enabling this setting will display a media flag with the number of subtitles available.
+ - **Hide audio language count** 
+   - _Requires installation of the add-on [Skin Helper Service](https://kodi.wiki/view/Add-on:Skin_Helper_Service)_  
+Enabling this setting will display a media flag with the number of audio languages available.
+ - **Hide Next Aired** 
+   - _Requires installation of the add-on [TV Show Next Aired](https://kodi.wiki/view/Add-on:TV_Show_-_Next_Aired)_  
+This setting will hide the tv show status media flag in the tv show and season library.
