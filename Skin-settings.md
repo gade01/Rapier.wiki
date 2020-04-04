@@ -2,8 +2,8 @@ Rapier is highly customizable and has a great deal of skin settings. This sectio
 
 ## **GENERAL** 
 **GENERAL**  
- - **Enable kiosk mode**  
-   - Once you've got everything set up the way you want, you can enable "kiosk mode" to lock your chosen views and hide selected buttons / functions.
+- **Enable kiosk mode**  
+  - Once you've got everything set up the way you want, you can enable "kiosk mode" to lock your chosen views and hide selected buttons / functions.
 - **Enable low CPU power mode** 
   - This setting might improve performance on lower powered systems. 
   - _When enabled, you can choose between these two options:_ 
