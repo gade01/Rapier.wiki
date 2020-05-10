@@ -6,9 +6,7 @@ The add-ons help improve features, performance, info etc. within the skin.
 To get the most out of Rapier the following add-ons are required - they should be installed automatically when installing the skin. If this is not the case, please install using the Kodi Add-on Manager or manually using the links below. Certain skin features will not be available if one or more of these add-ons are not installed on your system. 
 
 * [Favourites](https://kodi.wiki/view/Add-on:Favourites_script)
-* [Skin Helper Service](https://forum.kodi.tv/showthread.php?tid=235676)
-* [Skin Helper Widgets](https://github.com/kodi-community-addons/script.skin.helper.widgets)
-* [TV Show Next Aired](https://kodi.wiki/view/Add-on:TV_Show_-_Next_Aired)
+* [Embuary Helper](https://forum.kodi.tv/showthread.php?tid=345471)
 * [White Studio Icons add-on](http://mirrors.kodi.tv/addons/jarvis/resource.images.studios.white/)
 
 
@@ -18,14 +16,15 @@ The following add-ons are supported by Rapier.
 They can be installed using the Kodi Add-on Manager or manually using the links below. 
 
 * [Rapier UI Sounds](https://kodi.wiki/view/Add-on:Rapier_UI_Sounds)
+* [Skin Helper Service](https://forum.kodi.tv/showthread.php?tid=235676)
+* [TV Show Next Aired](https://kodi.wiki/view/Add-on:TV_Show_-_Next_Aired)
 * [Artist Slideshow](https://kodi.wiki/view/Add-on:Artist_Slideshow)
 * [Artwork Downloader](https://kodi.wiki/view/Add-on:Artwork_Downloader)
 * [Global Search](https://kodi.wiki/view/Add-on:Global_Search)
-* [Skin Helper Backgrounds](https://github.com/kodi-community-addons/script.skin.helper.backgrounds)
-* [Random and Last items](https://kodi.wiki/view/Add-on:Random_and_Last_items_script)
 * [Image Resource Selection script](https://forum.kodi.tv/showthread.php?tid=239558)
 * [CU LRC Lyrics](https://kodi.wiki/view/Add-on:CU_LRC_Lyrics)
 * [Weatherbit IO](https://forum.kodi.tv/showthread.php?tid=335425)
+* [Multi Weather](https://forum.kodi.tv/showthread.php?tid=352028)
 * [ExtendedInfo Script](https://kodi.wiki/view/Add-on:ExtendedInfo_Script)
 * [Skin Helper Skinbackup](https://github.com/kodi-community-addons/script.skin.helper.skinbackup)
 * [Up Next](https://forum.kodi.tv/showthread.php?tid=336747)
