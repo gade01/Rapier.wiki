@@ -10,6 +10,16 @@ To install this repository, you must do so by following these steps:
 1. Add-ons
 1. Install from zip file
 1. Locate the zip file you downloaded
-1. Install
+1. Install    
+
+
+Recommended Kodi settings:
+* _Settings > System > Add-ons > Updates:_  
+    - Install updates automatically
+* _Settings > System > Add-ons > Unknown sources:_  
+    - Enabled
+* _Settings > System > Add-ons > Update official add-ons from (Kodi 19 Matrix only):_  
+    - Any repositories  
+
 
 After this, you will automatically receive the latest development versions directly within Kodi. 
