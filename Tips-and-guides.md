@@ -58,7 +58,7 @@ You can add additional submenus to a category with less than 7 submenu items: eg
 ## Proper naming of files
 Rapier reads all file names.  
 If you use some of the below tags in the file name, additional media flags are displayed automatically. 
-* "bluray" / "blu-ray" / "bdrip" / "brrip" / "bd25" / "bd50": displays a Blu-ray logo
+* "bluray" / "blu-ray" / "bdrip" / "brrip" / "bdremux" / "bd25" / "bd50": displays a Blu-ray logo
 * "web-dl" / "web-download" / "webrip": displays a web-dl logo
 * ".3d." / "hsbs" / "sbs" / "half-sbs": displays a 3D logo
 The stereoscopic mode can also be automatically detected by Kodi, so you might see this logo without the tags in the file name.
@@ -72,6 +72,26 @@ The DVD logo will also be displayed if the file extension is: .img / .ifo / .vob
 * "dtsx" / "dts-x": if your file contains DTS-HD Master Audio, a DTS:X logo will display
 * "dtses" / "dts-es": if your file contains DTS Audio, a DTS-ES logo will display
 * ".unrated": displays an "Unrated" media flag
+* "Missingvideo" or "missingvideo" will grey out a missing movie or episode. See below for details.
+
+
+## Using the missing movie or episode feature
+You can add the missing movies for a movie set and missing episodes for tv shows.  
+They will be greyed out in the listing, so it's easy to see which ones are missing.    
+
+_What is required for missing movies:_
+1. Use any video file in any format (the smaller size, the better).
+1. Create a movie folder for the missing movie (like you normally do for movies)
+1. Name the file anything and add "Missingvideo" or "missingvideo" anywhere in the filename. 
+   * Eg. "Star.Wars.The.Rise.of.Skywalker.2019.missingvideo.mp4"
+1. Scrape the movie into your library and you're done.    
+
+_What is required for episodes:_
+1. Use any video file in any format (the smaller size, the better).
+1. Place the file in your tv show folder and give it the appropiate episode number and name.
+1. Add "Missingvideo" or "missingvideo" anywhere in the filename. 
+   * Eg. "Simpsons.S20E18.missingvideo.mp4"
+1. Scrape the episode into your library and you're done.
 
 
 ## Missing tv show clear logos in the home screen TV Shows Today widget
