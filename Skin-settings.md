@@ -261,8 +261,11 @@ Most items requires add-ons. If a required add-on is not installed, clicking an 
 
 ## **WEATHER**
 **WEATHER **
- - **Enable weather** 
-   - This will enable or disable the weather notification in the top status bar.
+ - **Weather add-on** 
+   - If a weather add-on is installed and enabled, the add-on name will display here.  
+If a weather add-on is not installed or disabled, you will be redirected to the weather settings window.
+ - **Weather add-on settings**
+   - This will open the settings dialog for the selected weather add-on.
  - **Show in home window only / Show in all windows** 
    - This will either display the weather notification in the home window only or in all windows.
  - **Select weather icon pack** 
