@@ -208,6 +208,12 @@ This requires the skin setting "Use only artist fanart for background" or "Use b
 This requires either the add-on [CDArt Manager](https://kodi.wiki/view/Add-on:CdART_Manager) and/or manually adding cdart.png images to your music library folders.
  - **Show "Paused" in fullscreen music** 
    - When pausing fullscreen music, this setting will dim the screen slighly and display a "Paused" label.
+ - **Lyrics add-on** 
+   - _Added from Rapier 12 / Kodi 19_
+   - Select your preferred lyrics add-on to use in the music visualization window.
+ - **Lyrics settings** 
+   - _Added from Rapier 12 / Kodi 19_
+   - This will open the settings dialog for the selected lyrics add-on.
  - **Enable video lyrics** 
    - _Requires the add-on [CU LRC Lyrics](https://kodi.wiki/view/Add-on:CU_LRC_Lyrics)_  
 During fullscreen music playback, this will enable music video style animated lyrics in sync with the music playing.  
