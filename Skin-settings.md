@@ -260,7 +260,7 @@ Most items requires add-ons. If a required add-on is not installed, clicking an 
 
 
 ## **WEATHER**
-**WEATHER **
+**WEATHER**
  - **Weather add-on** 
    - If a weather add-on is installed and enabled, the add-on name will display here.  
 If a weather add-on is not installed or disabled, you will be redirected to the weather settings window.
