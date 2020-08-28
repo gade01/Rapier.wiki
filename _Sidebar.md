@@ -35,6 +35,5 @@
 * [Configure menus](Skin-settings#Configure-menus)
 * [Weather](Skin-settings#Weather)
 * [Backgrounds](Skin-settings#Backgrounds)
-* [Add-ons](Skin-settings#Add-ons)
 * [Supported Add-ons](Skin-settings#Supported-add-ons)
 * [Reset Skin / Skin Settings](Skin-settings#Reset-skin)
