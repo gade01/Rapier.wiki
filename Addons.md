@@ -17,14 +17,12 @@ They can be installed using the Kodi Add-on Manager or manually using the links 
 
 * [Rapier UI Sounds](https://kodi.wiki/view/Add-on:Rapier_UI_Sounds)
 * [Skin Helper Service](https://forum.kodi.tv/showthread.php?tid=235676)
-* [TV Show Next Aired](https://kodi.wiki/view/Add-on:TV_Show_-_Next_Aired)
 * [Artist Slideshow](https://kodi.wiki/view/Add-on:Artist_Slideshow)
 * [Global Search](https://kodi.wiki/view/Add-on:Global_Search)
+* [TheMovieDb Helper](https://forum.kodi.tv/showthread.php?tid=345847)
 * [Image Resource Selection script](https://forum.kodi.tv/showthread.php?tid=239558)
 * [CU LRC Lyrics](https://kodi.wiki/view/Add-on:CU_LRC_Lyrics)
-* [Weatherbit IO](https://forum.kodi.tv/showthread.php?tid=335425)
 * [Multi Weather](https://forum.kodi.tv/showthread.php?tid=352028)
-* [ExtendedInfo Script](https://kodi.wiki/view/Add-on:ExtendedInfo_Script)
 * [Skin Helper Skinbackup](https://github.com/kodi-community-addons/script.skin.helper.skinbackup)
 * [Up Next](https://forum.kodi.tv/showthread.php?tid=336747)
 * [Embuary Info](https://kodi.wiki/view/Add-on:Embuary_Info)
@@ -43,8 +41,5 @@ They can be installed using the Kodi Add-on Manager or manually using the links 
 The following add-ons are supported by Rapier. They can be installed manually using the links below. 
 
 * [Netflix Add-on](https://forum.kodi.tv/showthread.php?tid=329767)
-* [Artwork Beef](https://forum.kodi.tv/showthread.php?tid=258886)
-* [TheMovieDb Helper](https://forum.kodi.tv/showthread.php?tid=345847)
 * [MyPicsDB](https://forum.kodi.tv/showthread.php?tid=133905)
 * [Library Editor](https://forum.kodi.tv/showthread.php?tid=158775)
-* [Script.youtube.browser](https://github.com/phil65/script.youtube.browser)
