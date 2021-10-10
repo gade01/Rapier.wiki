@@ -29,8 +29,9 @@ Rapier tries to support all the latest features Kodi has to offer as long as it 
 * Kodi 17 Krypton
 * Kodi 18 Leia
 * Kodi 19 Matrix
+* Kodi 20 Nexus
 
 ## Actively developed versions:
-* [Rapier 10 (Kodi 17 Krypton)](https://github.com/gade01/Rapier/tree/Krypton)
 * [Rapier 11 (Kodi 18 Leia)](https://github.com/gade01/Rapier/tree/Leia) 
-* [Rapier 12 (Kodi 19 Matrix)](https://github.com/gade01/Rapier)
+* [Rapier 12 (Kodi 19 Matrix)](https://github.com/gade01/Rapier/tree/Matrix)
+* [Rapier 13 (Kodi 20 Nexus)](https://github.com/gade01/Rapier)
